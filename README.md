@@ -41,7 +41,7 @@ AD23N 系列通用MCU SDK 固件程序
 
 * SDK 版本信息 : [SDK 历史版本](./doc/AD23N_SDK_发布版本信息.pdf)
 
-* SDK 介绍文档 : [SDK 快速开始简介](./doc/AD23N_SDK手册_v1.1.pdf)
+* SDK 介绍文档 : [SDK 快速开始简介](./doc/AD23N_SDK手册_v1.0.pdf)
 
 * SDK 在线文档 : [SDK 在线文档](https://doc.zh-jieli.com/AD23/zh-cn/master/index.html)
 
@@ -57,7 +57,7 @@ AD23N 系列通用MCU SDK 固件程序
 -------------
 请选择以下一个工程进行编译，下列目录包含了便于开发的工程文件：
 
-* 玩具类应用 : ./sdk/AD23N_voice_toy.cbp, 适用领域：
+* 玩具类应用 : ./sdk/AD23N_mbox_flash.cbp, 适用领域：
 
 即将发布：
 ------------

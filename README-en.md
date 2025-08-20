@@ -43,7 +43,7 @@ Documentation
 
 * SDK Version: [SDK History](./doc/AD23N_SDK_发布版本信息.pdf)
 
-* SDK introduction : [SDK quick start guide](./doc/AD23N_SDK手册_v1.1.pdf)
+* SDK introduction : [SDK quick start guide](./doc/AD23N_SDK手册_v1.0.pdf)
 
 * SDK Online documentation : [SDK Online documentation](https://doc.zh-jieli.com/AD23/zh-cn/master/index.html)
 
@@ -57,7 +57,7 @@ Build
 -------------
 Select a project to build. The following folders contains buildable projects:
 
-* APP_TOY: ./sdk/AD23N_voice_toy.cbp, usage: 
+* APP_TOY: ./sdk/AD23N_mbox_flash.cbp, usage: 
 
 
 Comming Soon：
