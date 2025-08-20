@@ -89,42 +89,32 @@ SDK function
 * Support decoding and playback of built-in FLASH
 * Support decoding and playback of external FLASH
 * Support decoding MIO function
-* Support decoding and playback of three formats: .a/.b/.e, .f1a/.f1b/.f1c, and ump3
+* Support decoding and playback of three formats: .a/.b/.e, .f1a/.f1b/.f1c, mp3, wav, and ump3
 * Support MIDI playback
-* Support sydfs, norfs, and simple_fat file systems;
-* Support AD, infrared, touch and other buttons;
+* Support sydfs, norfs, free fs, and fatfs file systems;
+* Support AD, IO and AD matrix buttons;
 * Support hardware SRC resampling;
-* Support ANS noise reduction, speed speed change, ECHO reverberation, vo_pitch change, voice_changer change, PCM_EQ and other sound effect algorithms;
-* Support up to .a/.b/.e + .f1a/.f1b/.f1c + .f1a/.f1b/.f1c three-way audio decoding and playback at the same time
-* DAC supports PWM differential output and external single-ended amplifier
-* Class-D amplifier (APA) Output, optional 8K, 11.025k, 12k, 16k, 22.05k, 24k, 32K, 44.1k, 48K sampling rate;
+* Support ANS noise reduction, speed change, ECHO reverb, vo_pitch pitch shifting, voice_changer voice effects, PCM floating-point EQ and other sound effect algorithms;
+* Support at least three-way simultaneous audio decoding and playback of .a/.b/.e + .f1a/.f1b/.f1c + .f1a/.f1b/.f1c formats.
+* DAC supports differential and single-ended output, and supports external amplifier
+* Class-D amplifier (APA) Output, optional 8K, 11.025k, 12k, 16k, 22.05k, 24k, 32K, 44.1k, 48K, 64k, 88.2k, 96k sampling rate;
 * Support analog DAC output, optional 8K, 11.025k, 12k, 16k, 22.05k, 24k, 32k, 44.1k, 48k, 64k, 88.2k, 96k sampling rate; (some chip packages do not have DAC pins and cannot use this function)
 * Support 10-bit SARADC driver;
 * Support vm power-off memory function;
-* Support MIO function and key prompt sound;
-* Support system FLASH software and hardware write protection;
-* Support system FLASH DTR function;
-* Support dual backup upgrade;
+* Support key prompt sound;
+* Support system FLASH hardware write protection;
 * Support soft shutdown Softoff, power consumption 2uA+;
-* Supports wake-up in place and low power consumption Powerdown, power consumption 19uA+;
+* Supports wake-up in place and low power consumption Powerdown, power consumption 35uA+;
   
 MCU information
 -------------
-* 32bit RISC / 240MHz /32K+4k+16K
+* 32bit RISC / 288MHz /152K+32K
 * flash 
 * 16bit audio adc
 * 16bit audio dac
 * 16bit Class-D Speaker Driver
 * 1 x Full speed USB
 * 1 x SD host controller
-* 3 x Multi-function 16bit timer
-* 2 x UART interface
-* 1 x I2C Master/Slave interface
-* 2 x SPI Master/Slave interface
-* 4 x MCPWM
-* 1 x GPCRC
-* 1 x 10bit GPADC(10 Channels)
-* 8 x GPIO Support function remapping
 
 Community
 --------------

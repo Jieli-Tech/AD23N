@@ -88,32 +88,32 @@ SDK主要功能
 * 支持内置FLASH的解码播放
 * 支持外置FLASH的解码播放
 * 支持解码MIO功能
-* 支持.a/.b/.e、.f1a/.f1b/.f1c、ump3这三种格式的解码播放
+* 支持.a/.b/.e、.f1a/.f1b/.f1c、ump3、mp3、wav这几种格式的解码播放
 * 支持MIDI播放
-* 支持变速变调（不过需要把系统时钟调整到100Mhz以上）
-* 最多支持.a/.b/.e + .f1a/.f1b/.f1c + .f1a/.f1b/.f1c 三路音频同时解码播放
-* DAC支持PWM差分输出，以及外接单端功放
-* Class-D 功放（APA） 输出， 可选 8K、 11.025k、 12k、 16k、 22.05k、 24k、 32K、 44.1k、48K 采样率；
+* 支持 sydfs, norfs, freefs, and fatfs这几种文件系统
+* 支持 AD, IO and AD矩阵按键;
+* 支持硬件的重采样（src）;
+* 支持 ANS 降噪、变速、ECHO 混响、vo_pitch 变调、voice_changer 变声、PCM浮点EQ 等音效算法
+* 至少支持同时进行 .a/.b/.e + .f1a/.f1b/.f1c + .f1a/.f1b/.f1c 三路音频解码与播放
+* DAC支持差分和单端输出，支持外接功放
+* Class-D 功放（APA） 输出， 可选 8K、 11.025k、 12k、 16k、 22.05k、 24k、 32K、 44.1k、48K、64k、 88.2k、 96k 采样率；
 * 支持模拟 DAC 输出， 可选 8K、 11.025k、 12k、 16k、 22.05k、 24k、 32k、 44.1k、 48k、64k、 88.2k、 96k 采样率；（部分芯片封装没有 DAC 引脚无法使用该功能）
-* 关机功耗2uA+
+* 支持 10 位 SARADC 驱动；
+* 支持 VM 掉电存储功能
+* 支持按键提示音；
+* 支持系统 FLASH 硬件写保护
+* 支持就地唤醒及低功耗 Powerdown，功耗 35uA+；
+* 支持软关机 Softoff，功耗 2uA+；
 
 MCU信息
 -------------
-* 32bit RISC / 240MHz /32K+4k+16K
+* 32bit RISC / 288MHz /152K+32K
 * flash 
 * 16bit audio adc
 * 16bit audio dac
 * 16bit Class-D Speaker Driver
 * 1 x Full speed USB
 * 1 x SD host controller
-* 3 x Multi-function 16bit timer
-* 2 x UART interface
-* 1 x I2C Master/Slave interface
-* 2 x SPI Master/Slave interface
-* 4 x MCPWM
-* 1 x GPCRC
-* 1 x 10bit GPADC(10 Channels)
-* 8 x GPIO Support function remapping
 
 社区
 --------------
